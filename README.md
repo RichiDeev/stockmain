@@ -85,11 +85,6 @@ installer/       script de Inno Setup
 .github/         integración continua y publicación de releases
 ```
 
-## Publicar una versión nueva
-
-1. Subí `version` en `Cargo.toml` (por ejemplo `1.1.0`) y hacé commit.
-2. Creá y subí la etiqueta: `git tag v1.1.0` y `git push origin v1.1.0`.
-3. GitHub Actions compila, genera el instalador y crea el release automáticamente.
 
 ## Licencia
 
