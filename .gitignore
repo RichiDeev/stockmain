@@ -1,0 +1,13 @@
+# Compilación
+/target
+
+# Instalador y paquetes generados
+/installer/Output
+/dist
+*.zip
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
