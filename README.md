@@ -4,13 +4,13 @@
 
 **Control de stock, pedidos y caja para negocios. Aplicación de escritorio 100 % nativa, hecha en Rust.**
 
-[![CI](https://github.com/TU_USUARIO/stockmain/actions/workflows/ci.yml/badge.svg)](https://github.com/TU_USUARIO/stockmain/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/TU_USUARIO/stockmain?color=555555)](https://github.com/TU_USUARIO/stockmain/releases/latest)
+[![CI](https://github.com/RichiDeev/stockmain/actions/workflows/ci.yml/badge.svg)](https://github.com/RichiDeev/stockmain/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/RichiDeev/stockmain?color=555555)](https://github.com/RichiDeev/stockmain/releases/latest)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-555555.svg)](LICENSE)
 ![Rust](https://img.shields.io/badge/Rust-2024-555555?logo=rust)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows-555555)
 
-[**Descargar**](https://github.com/TU_USUARIO/stockmain/releases/latest) ·
+[**Descargar**](https://github.com/RichiDeev/stockmain/releases/latest) ·
 [Funciones](#funciones) ·
 [Compilar](#compilar-desde-el-código)
 
